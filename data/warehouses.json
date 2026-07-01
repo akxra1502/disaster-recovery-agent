@@ -1,0 +1,35 @@
+[
+  {
+    "id": "WH-01",
+    "name": "Coimbatore Central Relief Depot",
+    "location": {"lat": 11.0168, "lon": 76.9558},
+    "inventory": {
+      "drinking_water_liters": 5000,
+      "food_kits": 800,
+      "medical_kits": 150,
+      "emergency_blankets": 600
+    }
+  },
+  {
+    "id": "WH-02",
+    "name": "Erode District Warehouse",
+    "location": {"lat": 11.3410, "lon": 77.7172},
+    "inventory": {
+      "drinking_water_liters": 1200,
+      "food_kits": 300,
+      "medical_kits": 40,
+      "emergency_blankets": 150
+    }
+  },
+  {
+    "id": "WH-03",
+    "name": "Salem Regional Storage Unit",
+    "location": {"lat": 11.6643, "lon": 78.1460},
+    "inventory": {
+      "drinking_water_liters": 3000,
+      "food_kits": 200,
+      "medical_kits": 500,
+      "emergency_blankets": 900
+    }
+  }
+]

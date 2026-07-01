@@ -1,0 +1,9 @@
+# Current prototype: pure Python standard library only, no dependencies required.
+
+# Planned (next milestone) -- production stack per architecture doc:
+# langgraph
+# langchain
+# faiss-cpu
+# redis
+# psycopg2-binary
+# openai   # or the appropriate GPT-5.5 client SDK
